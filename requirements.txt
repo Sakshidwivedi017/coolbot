@@ -1,0 +1,6 @@
+gradio
+requests
+python-dotenv
+google-generativeai
+TTS
+openai-whisper

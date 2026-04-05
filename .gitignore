@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+venv_mac/
+.env
+
+# Large Binary Models (DO NOT PUSH TO GITHUB)
+data/vosk-model-en-us-0.22/
+
+# Python Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Voice/Audio Files (Generated)
+*.wav
+*.mp3
+
+# Project Specific Data
+long_term_memory.json
+
+# Large Binary Folders (Now moved to Python libs)
+whisper.cpp/
+
+# macOS files
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
